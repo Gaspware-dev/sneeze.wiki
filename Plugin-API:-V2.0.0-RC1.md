@@ -1,6 +1,6 @@
-# Plugin API: CMS-Split
+# Plugin-API: V2.0.0-RC1
 
-Plugin API version **1**. This page is the full contract for a Sneeze plugin on the CMS-Split line: the manifest, every `PluginApi` method, every core hook, and the studio `boot(sneeze)` bridge.
+Plugin API version **1**. This page is the full contract for a Sneeze plugin on the v2.0.0-rc.1 product line: the manifest, every `PluginApi` method, every core hook, and the studio `boot(sneeze)` bridge.
 
 An enabled plugin is trusted PHP. Capabilities guard `PluginApi`. They are not a sandbox. Core hooks in the catalog require the `compile` capability. `workspace`, `sideTab`, `writePanel`, `mediaPanel`, `settingsPanel`, and `toolbarItem` require `studio`. A listener that throws is recorded and skipped; the value passed into a filter is kept.
 
